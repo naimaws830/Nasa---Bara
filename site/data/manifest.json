@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:11:14Z",
+  "generatedAt": "2026-12-04T04:00:46Z",
   "mode": "real",
   "files": [
     {
@@ -10,188 +10,188 @@
     },
     {
       "path": "calendar/dist_bintulu.json",
-      "bytes": 13210,
-      "sha256": "f8e516c60f54834677616c7b8caca2581b4b783f372fd633e64e66d17eddf0bd",
+      "bytes": 13254,
+      "sha256": "b84bdd218ee63decbd5e3a5cf9c1e8481eca0bb6faf598d6dfc9d300c0646de9",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_dalat.json",
-      "bytes": 12820,
-      "sha256": "bf0fe42ec9bbba14de2bd5634fc1642a742c59856fc632c1b5e87145ae67cb46",
+      "bytes": 12861,
+      "sha256": "f840aafebcaff65233ecd985bd04ae3351e68ff9bea03943b03dcb2437bdd424",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_daro.json",
-      "bytes": 12741,
-      "sha256": "90744157404c0843da327e592e7eda3180784d1c25deb0328db776d8092d719d",
+      "bytes": 12782,
+      "sha256": "699adaa69eb6a875e3881d0bbe0bb2bdd4df07b2217ae56f75f5c0b80b4fd3c7",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_julau.json",
-      "bytes": 12608,
-      "sha256": "1ccacc46302d8d1aa6eba193baefac3deca7e4f92a2344510314da781998539e",
+      "bytes": 12649,
+      "sha256": "56f1252c3ec2ef4bf4d2c0feb98dc2e092e1fe20f71d9befdb1d37736af82d75",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_kanowit.json",
-      "bytes": 12599,
-      "sha256": "587e7df2c290574366d04f977e3e39929f37ddf8e918c1630db5df8666ec0ac6",
+      "bytes": 12640,
+      "sha256": "b112c4fe66ad7ab399033ba15f86b1947368628c7b6683d16ad22fbbebde50e9",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_maradong.json",
-      "bytes": 12678,
-      "sha256": "0bd42ce5f13292512b46721ceacefb4c7be6bd826c0bcdd6090889c3ce06be0d",
+      "bytes": 12719,
+      "sha256": "e0fe0a7bd827df4598efc11b11cec2007b2be7adc9199c5f80cba4c3c92d09de",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_matu.json",
-      "bytes": 12874,
-      "sha256": "d78a6d242d23a15ac4132e4d2ef6036209c1f67bcae1be5f14b8f7c653744b7f",
+      "bytes": 12915,
+      "sha256": "c88ef0183fb71e389b3d720ab119a6460921107ed2d7d78f4b658eb4aef63d21",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_mukah.json",
-      "bytes": 13205,
-      "sha256": "8f6bdc25854fd02e326a8f483867b91c39c455e0cce39238f278c820717da8c3",
+      "bytes": 13248,
+      "sha256": "3c843d4823102902d16c021cee37e0c4f8bdef7ed0ad3af9394bf8afdef8817d",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_pakan.json",
-      "bytes": 12675,
-      "sha256": "f3794c018a936c54f1b579ed7eeacb1e2096ed42d46d8d143bc04dc6c7dba96c",
+      "bytes": 12716,
+      "sha256": "bb4792b93bb1d77a6c67c376a291d468988e6fe972c06572240a1d5dd6e87cfb",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_sarikei.json",
-      "bytes": 12630,
-      "sha256": "deeaa41f6db7c8093e4160dec88639388ecf0af4007b21ecc6d9ff26623f0642",
+      "bytes": 12671,
+      "sha256": "a21baca50055697227c034ddbd8555f5ab56dcc364f316f47eb5e6065f08b6eb",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_sebauh.json",
-      "bytes": 13160,
-      "sha256": "584d8c4bb2e5241cbed6f493cc47b2e20cdea61e6a2f4696a67a6f29f322e91b",
+      "bytes": 13203,
+      "sha256": "9f84e077493df931aeb281f5dd97c87af93984450f7a52a968a5c55f449357e1",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_selangau.json",
-      "bytes": 12914,
-      "sha256": "daae6f5f9f1c35903c2ca71fb2d9caa68e974330f0a0bc47cd4017135612b8fd",
+      "bytes": 12957,
+      "sha256": "6809963765704defbe6cbfb610221c988f97a08884907909bf260eb21a87a90e",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_sibu.json",
-      "bytes": 13087,
-      "sha256": "cc3b1cff7ba10773e298b33870938a392c7eb5b0b3ac7d9c96179b133124c47e",
+      "bytes": 13130,
+      "sha256": "f225592f4ecdec3a0092a75171d114c2c3742b2a6f681be86c989b6dd463d91c",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_tanjung-manis.json",
-      "bytes": 12493,
-      "sha256": "411c484ab8aa0cfa47138f26d8a646393c44b3c4547bdbf81201e569675a3cd2",
+      "bytes": 12534,
+      "sha256": "6ba03bb516bb86770e65deedbe3f09855025fbed1f1f3f252ad1529550c36ccf",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/dist_tatau.json",
-      "bytes": 12971,
-      "sha256": "595d06f052aaed4eae1a2d20d9c6908091f42b8fe616add1dcd99df5b58d51af",
+      "bytes": 13014,
+      "sha256": "f7a725b3153d8528d9e730066982c743e545e713b0666059870d88672012be73",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/div_bintulu.json",
-      "bytes": 13558,
-      "sha256": "1d59c7b7a0fa68b26dded2846763b3f6e377a267c4a35371511d0bf2dd9c6544",
+      "bytes": 13603,
+      "sha256": "92b6c2c8e3824ba93b73ffd700d44167eec2e3faa5a10ee77f9be3e5c5099a51",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/div_mukah.json",
-      "bytes": 13530,
-      "sha256": "85527c925de7689f98a2c84a836a4d766881187afcf0457c1f9a54e669a859e0",
+      "bytes": 13574,
+      "sha256": "62966ee3d47957c5364bad88736542e6d801e420124c0008c7fd602b1bc3533b",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/div_sarikei.json",
-      "bytes": 13010,
-      "sha256": "4fa48c349fe3913bd04f693ce427e3731d4c6752699d47c0c5d269171311e934",
+      "bytes": 13053,
+      "sha256": "e9b3f579bfff3b3049fd98cb21714924413196ba0e0b4c331bc18730e013d3d1",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/div_sibu.json",
-      "bytes": 13332,
-      "sha256": "fd0f6ae1ae8eb4c7cd4ca4b4efe26fbd5dc766461debf592925e1252a30b1654",
+      "bytes": 13374,
+      "sha256": "ac828675ef032b29d028a5efb0c68fdde77b456ccba0c1cbfce5239fb468aeff",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "calendar/sarawak.json",
-      "bytes": 14512,
-      "sha256": "9f3096fcaa8a50ddeda050b5eb3dbb2240bca3a6d2dc11ad3a2a9a8f369ce315",
+      "bytes": 14557,
+      "sha256": "561b181aaa6b2704309e4eae8cdd06df85dcac0c2fc416f1f78e55436a97aba4",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "forecast.json",
-      "bytes": 6508,
-      "sha256": "062586e82f5930e0502bf7382cf3b042ff35c0f1eb44fb61ac0c6eee4545fe8e",
+      "bytes": 6504,
+      "sha256": "b9f3b5145740da3d39fd7a32b1d82c0a1091e3aa618de13c2242fddf699ecaad",
       "coverage": null
     },
     {
@@ -427,26 +427,26 @@
     },
     {
       "path": "map/2026.json",
-      "bytes": 126744,
-      "sha256": "d067358892204350089aed1ed6ff14f7cd0d8a0c334755e94acb0c62933f74d2",
+      "bytes": 127594,
+      "sha256": "82047095b2f741dca66dd62cead8bc954a2d2028242473073c0c6ea91a0443b0",
       "coverage": {
         "start": "2026-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "meta.json",
       "bytes": 3959,
-      "sha256": "10ee31d87008ea916a651fdf9bfece932d5e52e7ef9e5bbe6523ae6560ba0d01",
+      "sha256": "e88678d1f361f3a21a7ec32d133922081b49b423d083e648b62702737d61349d",
       "coverage": {
         "start": "2001-01",
-        "end": "2026-10"
+        "end": "2026-11"
       }
     },
     {
       "path": "rain.json",
-      "bytes": 13267,
-      "sha256": "3a3eaa3656abcd713cd81518f594c2cc357e4b541be1b81641b2af23b86428b4",
+      "bytes": 13316,
+      "sha256": "c3faa464952b7268aa47cc105782bf2a3359fedd1fc49140ff0960ed8a0cd4c5",
       "coverage": null
     }
   ]
