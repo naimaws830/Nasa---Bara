@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:39:08Z",
+  "generatedAt": "2026-12-06T11:35:32Z",
   "mode": "real",
   "files": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "path": "calendar/dist_bintulu.json",
-      "bytes": 13254,
-      "sha256": "b84bdd218ee63decbd5e3a5cf9c1e8481eca0bb6faf598d6dfc9d300c0646de9",
+      "bytes": 13253,
+      "sha256": "b85d4bc1773ddb127e41bd7b707db48018da3ddfea1bf68d4953732075e25593",
       "coverage": {
         "start": "2001-01",
         "end": "2026-11"
@@ -145,8 +145,8 @@
     },
     {
       "path": "calendar/div_bintulu.json",
-      "bytes": 13603,
-      "sha256": "92b6c2c8e3824ba93b73ffd700d44167eec2e3faa5a10ee77f9be3e5c5099a51",
+      "bytes": 13602,
+      "sha256": "e5f48277249eac9aa723d44eb138c6920276e6036993752bd36cf47eb915bda7",
       "coverage": {
         "start": "2001-01",
         "end": "2026-11"
@@ -182,7 +182,7 @@
     {
       "path": "calendar/sarawak.json",
       "bytes": 14557,
-      "sha256": "561b181aaa6b2704309e4eae8cdd06df85dcac0c2fc416f1f78e55436a97aba4",
+      "sha256": "dd060955fb9b681494a057633c2fd58574c77df27f1832af7fd91dfdaa1e2c96",
       "coverage": {
         "start": "2001-01",
         "end": "2026-11"
@@ -190,8 +190,8 @@
     },
     {
       "path": "forecast.json",
-      "bytes": 6505,
-      "sha256": "1eb1d49116609618620c318d7dfdc444a5e42afdfd069b4d664000ade0218750",
+      "bytes": 6504,
+      "sha256": "1824c2fde188d99ef334d39cea059232a514d287faff89c883129df76a84f913",
       "coverage": null
     },
     {
@@ -427,8 +427,8 @@
     },
     {
       "path": "map/2026.json",
-      "bytes": 127594,
-      "sha256": "82047095b2f741dca66dd62cead8bc954a2d2028242473073c0c6ea91a0443b0",
+      "bytes": 127769,
+      "sha256": "2cdc423496757162967623ec350c8526c65057467ca4ab68257e5f76aef25831",
       "coverage": {
         "start": "2026-01",
         "end": "2026-11"
@@ -436,8 +436,8 @@
     },
     {
       "path": "meta.json",
-      "bytes": 3959,
-      "sha256": "11b896af5c466fe786f5bd83306564477217c340d1abeeb48165df1f93f51bc7",
+      "bytes": 3961,
+      "sha256": "2eff3946f1196ca9af9a1307844e42d39e48959f8b104ec1208a1ed3a0a246b8",
       "coverage": {
         "start": "2001-01",
         "end": "2026-11"
