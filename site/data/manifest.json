@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:10:22Z",
+  "generatedAt": "2026-12-10T17:53:48Z",
   "mode": "real",
   "files": [
     {
@@ -191,7 +191,7 @@
     {
       "path": "forecast.json",
       "bytes": 6505,
-      "sha256": "5b6951f71fb1159968aa4c4fddb84bc0d0ba08b379d08db0c9037211a8b7dd92",
+      "sha256": "70b0852098c0634fb78b70b295e18eb76b780a66ffbeb7899b2638bec7b5c4aa",
       "coverage": null
     },
     {
@@ -437,7 +437,7 @@
     {
       "path": "meta.json",
       "bytes": 3961,
-      "sha256": "566657044653a334793b2701acad04bf26984117a50558850bf3d4d4498ad02f",
+      "sha256": "64dc352aa9f86b122e2c99f4c0e222c388784e3e61aedff3e071ed8dd2136836",
       "coverage": {
         "start": "2001-01",
         "end": "2026-11"
